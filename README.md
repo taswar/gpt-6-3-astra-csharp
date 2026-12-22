@@ -8,6 +8,7 @@
 ![.NET 11](https://img.shields.io/badge/.NET-11-512BD4)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
+- 📖 Full walkthrough: [GPT-6.3 Astra for C# Developers](https://taswar.zeytinsoft.com/gpt-6-3-astra-csharp-developers-guide/?utm_source=github&utm_medium=readme&utm_campaign=gpt-6-3-astra-csharp&utm_content=walkthrough)
 - 🤝 Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 - ⭐ If this sample helps you, star the repo so other .NET developers can find it.
 - 🔁 Related: [GPT-6.2 Astra vs Sol C# Sample](https://github.com/taswar/GPT-6.2-Astra-vs-Sol-CSharp-Sample) and [GPT-6.1 Sol C# Demo](https://github.com/taswar/Gpt-6.1-Sol-CSharp-Demo)
