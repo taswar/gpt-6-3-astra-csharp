@@ -2,6 +2,8 @@
 
 > A runnable .NET 11 console app that calls **GPT-6.3 Astra** through the Responses API with plain `HttpClient` and `System.Text.Json`. It compares 6.3 against 6.2 on two engineering tasks, triages a support call from audio, and starts a persistent-mode run.
 
+![GPT-6.3 Astra for C# Developers](gpt-6-3-astra-csharp-feature-image.png)
+
 [![Build](https://github.com/taswar/gpt-6-3-astra-csharp/actions/workflows/dotnet.yml/badge.svg)](https://github.com/taswar/gpt-6-3-astra-csharp/actions/workflows/dotnet.yml)
 ![.NET 11](https://img.shields.io/badge/.NET-11-512BD4)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
