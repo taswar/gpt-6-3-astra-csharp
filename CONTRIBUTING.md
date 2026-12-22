@@ -49,6 +49,8 @@ For anything larger than a small fix, open an issue first so we can agree on the
 - [ ] The README reflects any change in samples, settings or output.
 - [ ] The pull request description says what changed and why.
 
+The build workflow runs on every pull request and has to pass before a merge.
+
 ## Reporting a bug
 
 Open an issue and include:
