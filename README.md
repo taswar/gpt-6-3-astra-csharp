@@ -8,7 +8,7 @@
 
 - 🤝 Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 - ⭐ If this sample helps you, star the repo so other .NET developers can find it.
-- 🔁 Related: [GPT-6.1 Sol C# Demo](https://github.com/taswar/Gpt-6.1-Sol-CSharp-Demo)
+- 🔁 Related: [GPT-6.2 Astra vs Sol C# Sample](https://github.com/taswar/GPT-6.2-Astra-vs-Sol-CSharp-Sample) and [GPT-6.1 Sol C# Demo](https://github.com/taswar/Gpt-6.1-Sol-CSharp-Demo)
 - For my free ebook on prompt engineering, see [Prompt Engineering for .NET Developers](https://github.com/taswar/PromptEngineeringForDotNetDevelopers)
 
 It's one `Program.cs` with no SDK or wrapper library. The only NuGet packages read your settings. Each run prints its token usage, so you can see what the work costs before you put it into a pipeline.
@@ -81,6 +81,7 @@ Everything is read from user secrets, and environment variables override them.
 - **The tools are simulations.** The error logs and commit history are hard-coded in `Program.cs`. Nothing touches a real system.
 - **Output varies.** Responses are model-generated and differ between runs. Compare token counts across several runs, not just one.
 - **Each request has a 5-minute timeout.**
+- **Audio availability varies by host.** A platform can serve this model for text and images and still reject audio with a `400` error. Persistent mode may not be available everywhere either.
 
 ## Troubleshooting
 
